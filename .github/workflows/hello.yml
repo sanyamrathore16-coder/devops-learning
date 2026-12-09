@@ -12,4 +12,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Display environment variable
-        run: echo "Environment: ${{ vars.ENVIRONMENT }}"
+     run: 'echo "Environment: ${{ vars.ENVIRONMENT }}"'
