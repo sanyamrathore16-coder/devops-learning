@@ -1,0 +1,15 @@
+
+name: First GitHub Actions Workflow
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Display environment variable
+        run: echo "Environment: ${{ vars.ENVIRONMENT }}"
